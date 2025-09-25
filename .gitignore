@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+ghostface_env/
+
+# IDE / OS
+.DS_Store
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+# Project artifacts
+logs/
+plots/
+checkpoints/
+*.h5
+models/
+GhostFaceNets/
+
+# Dataset backups and large caches
+Dataset_backup/
+dataset_backup/
+dataset_raw/
+*.npz
+
+# TensorBoard
+*/events.out.tfevents.*
+
+# Misc
+*.tmp
+*.bak

@@ -1,0 +1,81 @@
+{
+  "dataset_info": {
+    "name": "Face Recognition Training Kit - Phase 3",
+    "version": "3.0.0",
+    "description": "High-quality face verification dataset with enhanced quality metrics",
+    "created": "2025-08-24 17:30:27",
+    "source": "LFW Dataset with Phase 3 Enhanced Preprocessing",
+    "format": "NPZ Compressed"
+  },
+  "data_specification": {
+    "image_format": "RGB",
+    "image_size": [
+      112,
+      112,
+      3
+    ],
+    "normalization": "Float32 range [0.0, 1.0]",
+    "data_type": "face_verification_pairs",
+    "quality_scoring": "4-component enhanced (sharpness, pose, illumination, completeness)"
+  },
+  "splits": {
+    "train": {
+      "total_pairs": 4548,
+      "positive_pairs": 1548,
+      "negative_pairs": 3000,
+      "balance_ratio": 0.516,
+      "quality_stats": {
+        "mean": 0.6343081896889483,
+        "std": 0.058196259057984236,
+        "min": 0.43961282080007297,
+        "max": 0.8011445388831142
+      },
+      "estimated_size_mb": 1364.3999999999999
+    },
+    "val": {
+      "total_pairs": 1516,
+      "positive_pairs": 516,
+      "negative_pairs": 1000,
+      "balance_ratio": 0.516,
+      "quality_stats": {
+        "mean": 0.6353089489065815,
+        "std": 0.05781409994260204,
+        "min": 0.43961282080007297,
+        "max": 0.7901289673483722
+      },
+      "estimated_size_mb": 454.8
+    },
+    "test": {
+      "total_pairs": 1517,
+      "positive_pairs": 517,
+      "negative_pairs": 1000,
+      "balance_ratio": 0.517,
+      "quality_stats": {
+        "mean": 0.6359310931111086,
+        "std": 0.057826654658124546,
+        "min": 0.45857455325592567,
+        "max": 0.8011445388831142
+      },
+      "estimated_size_mb": 455.09999999999997
+    }
+  },
+  "usage": {
+    "loading": "data = np.load(\"train_data.npz\")",
+    "images": "data[\"images1\"], data[\"images2\"] -> (N, 112, 112, 3) float32",
+    "labels": "data[\"labels\"] -> (N,) int32, 0=different, 1=same person",
+    "quality": "data[\"quality1\"], data[\"quality2\"] -> (N,) float32 quality scores",
+    "paths": "data[\"paths1\"], data[\"paths2\"] -> (N,) string original image paths"
+  },
+  "training_ready": {
+    "pytorch": "torch.FloatTensor(data[\"images1\"])",
+    "tensorflow": "tf.constant(data[\"images1\"])",
+    "format_conversion": "HWC format, use .permute(0,3,1,2) for CHW in PyTorch"
+  },
+  "summary": {
+    "total_pairs": 7581,
+    "estimated_total_size_mb": 2274.2999999999997,
+    "quality_enhanced": true,
+    "balance_achieved": true,
+    "training_ready": true
+  }
+}

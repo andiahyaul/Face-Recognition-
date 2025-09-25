@@ -1,0 +1,290 @@
+{
+  "conversion_timestamp": "2025-09-25T15:58:34.574594",
+  "target_dtype": "float16",
+  "files_converted": [
+    {
+      "input_file": "dataset/train_data_clean.npz",
+      "output_file": "dataset_compressed/train_data_clean_fp16.npz",
+      "size_analysis": {
+        "file_size_bytes": 374899516,
+        "file_size_mb": 357.532039642334,
+        "estimated_memory_bytes": 1124698548,
+        "estimated_memory_gb": 1.0474571473896503,
+        "can_load_safely": true
+      },
+      "conversion_details": [
+        {
+          "array_name": "images1",
+          "original_dtype": "float32",
+          "original_size_mb": 643.2685546875,
+          "original_range": [
+            0.0,
+            1.0
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.0,
+            1.0
+          ],
+          "max_error": 0.00024318695068359375,
+          "mean_error": 6.119138561189175e-05,
+          "converted_size_mb": 321.63427734375,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "images2",
+          "original_dtype": "float32",
+          "original_size_mb": 643.2685546875,
+          "original_range": [
+            0.0,
+            1.0
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.0,
+            1.0
+          ],
+          "max_error": 0.00024318695068359375,
+          "mean_error": 6.091931936680339e-05,
+          "converted_size_mb": 321.63427734375,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "quality1",
+          "original_dtype": "float32",
+          "original_size_mb": 0.017093658447265625,
+          "original_range": [
+            0.5003003478050232,
+            0.801144540309906
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.50048828125,
+            0.80126953125
+          ],
+          "max_error": 0.00024396181106567383,
+          "mean_error": 0.00012237016926519573,
+          "converted_size_mb": 0.008546829223632812,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "quality2",
+          "original_dtype": "float32",
+          "original_size_mb": 0.017093658447265625,
+          "original_range": [
+            0.5003003478050232,
+            0.7901289463043213
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.50048828125,
+            0.7900390625
+          ],
+          "max_error": 0.0002440810203552246,
+          "mean_error": 0.0001251390640391037,
+          "converted_size_mb": 0.008546829223632812,
+          "compression_ratio": 2.0,
+          "success": true
+        }
+      ],
+      "total_original_size_mb": 1286.5712966918945,
+      "total_converted_size_mb": 643.2856483459473,
+      "overall_compression_ratio": 2.0,
+      "success": true
+    },
+    {
+      "input_file": "dataset/val_data_clean.npz",
+      "output_file": "dataset_compressed/val_data_clean_fp16.npz",
+      "size_analysis": {
+        "file_size_bytes": 124428952,
+        "file_size_mb": 118.6646957397461,
+        "estimated_memory_bytes": 373286856,
+        "estimated_memory_gb": 0.3476504758000374,
+        "can_load_safely": true
+      },
+      "conversion_details": [
+        {
+          "array_name": "images1",
+          "original_dtype": "float32",
+          "original_size_mb": 214.18359375,
+          "original_range": [
+            0.0,
+            1.0
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.0,
+            1.0
+          ],
+          "max_error": 0.00024318695068359375,
+          "mean_error": 6.139964534668252e-05,
+          "converted_size_mb": 107.091796875,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "images2",
+          "original_dtype": "float32",
+          "original_size_mb": 214.18359375,
+          "original_range": [
+            0.0,
+            1.0
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.0,
+            1.0
+          ],
+          "max_error": 0.00024318695068359375,
+          "mean_error": 6.077121361158788e-05,
+          "converted_size_mb": 107.091796875,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "quality1",
+          "original_dtype": "float32",
+          "original_size_mb": 0.0056915283203125,
+          "original_range": [
+            0.5003003478050232,
+            0.7901289463043213
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.50048828125,
+            0.7900390625
+          ],
+          "max_error": 0.00024390220642089844,
+          "mean_error": 0.00012406683526933193,
+          "converted_size_mb": 0.00284576416015625,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "quality2",
+          "original_dtype": "float32",
+          "original_size_mb": 0.0056915283203125,
+          "original_range": [
+            0.5001285076141357,
+            0.7856238484382629
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.5,
+            0.78564453125
+          ],
+          "max_error": 0.00024372339248657227,
+          "mean_error": 0.00012651081488002092,
+          "converted_size_mb": 0.00284576416015625,
+          "compression_ratio": 2.0,
+          "success": true
+        }
+      ],
+      "total_original_size_mb": 428.3785705566406,
+      "total_converted_size_mb": 214.1892852783203,
+      "overall_compression_ratio": 2.0,
+      "success": true
+    },
+    {
+      "input_file": "dataset/test_data_clean.npz",
+      "output_file": "dataset_compressed/test_data_clean_fp16.npz",
+      "size_analysis": {
+        "file_size_bytes": 125267695,
+        "file_size_mb": 119.46458339691162,
+        "estimated_memory_bytes": 375803085,
+        "estimated_memory_gb": 0.3499938966706395,
+        "can_load_safely": true
+      },
+      "conversion_details": [
+        {
+          "array_name": "images1",
+          "original_dtype": "float32",
+          "original_size_mb": 214.9013671875,
+          "original_range": [
+            0.0,
+            1.0
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.0,
+            1.0
+          ],
+          "max_error": 0.00024318695068359375,
+          "mean_error": 6.127474625827745e-05,
+          "converted_size_mb": 107.45068359375,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "images2",
+          "original_dtype": "float32",
+          "original_size_mb": 214.9013671875,
+          "original_range": [
+            0.0,
+            1.0
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.0,
+            1.0
+          ],
+          "max_error": 0.00024318695068359375,
+          "mean_error": 6.062271859264001e-05,
+          "converted_size_mb": 107.45068359375,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "quality1",
+          "original_dtype": "float32",
+          "original_size_mb": 0.005710601806640625,
+          "original_range": [
+            0.5020278096199036,
+            0.801144540309906
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.501953125,
+            0.80126953125
+          ],
+          "max_error": 0.00024384260177612305,
+          "mean_error": 0.00012380896077957004,
+          "converted_size_mb": 0.0028553009033203125,
+          "compression_ratio": 2.0,
+          "success": true
+        },
+        {
+          "array_name": "quality2",
+          "original_dtype": "float32",
+          "original_size_mb": 0.005710601806640625,
+          "original_range": [
+            0.5020278096199036,
+            0.7850147485733032
+          ],
+          "target_dtype": "float16",
+          "converted_range": [
+            0.501953125,
+            0.78515625
+          ],
+          "max_error": 0.00024390220642089844,
+          "mean_error": 0.0001233967486768961,
+          "converted_size_mb": 0.0028553009033203125,
+          "compression_ratio": 2.0,
+          "success": true
+        }
+      ],
+      "total_original_size_mb": 429.8141555786133,
+      "total_converted_size_mb": 214.90707778930664,
+      "overall_compression_ratio": 2.0,
+      "success": true
+    }
+  ],
+  "total_original_size_mb": 2144.7640228271484,
+  "total_converted_size_mb": 1072.3820114135742,
+  "overall_compression_ratio": 2.0,
+  "memory_peak_gb": 8.0,
+  "success": true
+}
